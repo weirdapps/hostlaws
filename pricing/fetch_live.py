@@ -52,20 +52,37 @@ DEFAULT_OUT = ROOT / "research" / "live-prices.json"
 
 _USER_AGENT = "hostlaws-pricing/1.0 (+https://hostlaws.com)"
 
+# Seconds to wait before each new attempt when a provider refuses for now (429
+# or 503). Azure's list is some 20 pages, and one refused page used to throw
+# away the whole provider for the day.
+_RETRY_WAITS = (5, 15, 30, 60)
+_RETRY_AFTER_CAP = 120
+
+
+def _read(req: urllib.request.Request, timeout: int) -> bytes:
+    for wait in (*_RETRY_WAITS, None):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            if wait is None or exc.code not in (429, 503):
+                raise
+            asked = exc.headers.get("Retry-After") or ""
+            time.sleep(min(int(asked), _RETRY_AFTER_CAP) if asked.isdigit() else wait)
+    raise AssertionError("unreachable: the last attempt returns or raises")
+
 
 def _get(url: str, token: str | None = None, timeout: int = 30) -> dict | list:
     headers = {"Accept": "application/json", "User-Agent": _USER_AGENT}
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(_body(resp.read()))
+    return json.loads(_body(_read(req, timeout)))
 
 
 def _get_text(url: str, timeout: int = 30) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": _USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return _body(resp.read())
+    return _body(_read(req, timeout))
 
 
 def _body(raw: bytes) -> str:
