@@ -1351,26 +1351,26 @@
    "segment": "vps_eu",
    "category": "vps",
    "plan_name": "VPS M+ (Linux)",
-   "ranking_caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.8400 per GB of RAM ex VAT; from month 4 it is EUR 2.5200. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed.",
+   "ranking_caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 12 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure.",
    "alternative_commitment_pricing": null,
    "jurisdiction_of_seller": "DE",
    "jurisdiction_note": "Country of the contracting legal entity, from providers-merged.json. Not the location of the servers. Switzerland (Infomaniak, Exoscale) is not in the EU.",
    "legal_entity": "IONOS SE",
    "url": "https://www.ionos.de/server/vps",
-   "captured_on": "2026-11-15",
+   "captured_on": "2026-12-13",
    "price": {
-    "amount": 4.0,
+    "amount": 12.0,
     "currency": "EUR",
     "period": "month",
     "vat": "inc",
-    "commitment": "annual",
+    "commitment": "monthly",
     "url": "https://www.ionos.de/server/vps",
-    "captured_on": "2026-11-15"
+    "captured_on": "2026-12-13"
    },
-   "price_ex_vat_eur": 3.36,
-   "price_ex_vat_basis": "derived here: gross / 1.19 at the 19 percent rate the page states. The page no longer carries IONOS's own net figures (checked 2026-11-15).",
-   "vat_note": "Quoted INC VAT at 19 percent: EUR 4.00 gross now, EUR 12.00 gross at renewal. The ex-VAT equivalents used for every normalisation here, EUR 3.36 and EUR 10.08, are gross / 1.19 computed here. Until 2026-08-18 the page's Next.js payload carried IONOS's own net figures; the rebuilt page checked on 2026-11-15 does not. IONOS is the only provider in this file that quotes inc-VAT, and comparing its gross figure against an ex-VAT competitor overstates IONOS by 19 percent.",
-   "is_promotional": true,
+   "price_ex_vat_eur": 10.08,
+   "price_ex_vat_basis": "derived here: gross / 1.19 at 19 percent German VAT. The page states 'Preise inkl. MwSt.' and carries no net figures (checked 2026-12-13).",
+   "vat_note": "Quoted INC VAT at 19 percent: EUR 12.00 gross. The ex-VAT equivalent used for every normalisation here, EUR 10.08, is gross / 1.19 computed here. IONOS is the only provider in this file that quotes inc-VAT, and comparing its gross figure against an ex-VAT competitor overstates IONOS by 19 percent.",
+   "is_promotional": false,
    "renewal": {
     "amount": 12.0,
     "currency": "EUR",
@@ -1403,35 +1403,33 @@
     "exclusion_reasons": []
    },
    "normalised_on_current_price": {
-    "basis_price_eur_month": 3.36,
+    "basis_price_eur_month": 10.08,
     "basis": "current price as quoted, ex VAT",
-    "eur_per_gb_ram_month": 0.84,
-    "eur_per_gb_ram_formula": "3.3600 EUR / 4 GB RAM = 0.8400 EUR per GB per month",
-    "eur_per_vcpu_month": 1.68,
-    "eur_per_vcpu_formula": "3.3600 EUR / 2 vCPU = 1.6800 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 2.52,
+    "eur_per_gb_ram_formula": "10.0800 EUR / 4 GB RAM = 2.5200 EUR per GB per month",
+    "eur_per_vcpu_month": 5.04,
+    "eur_per_vcpu_formula": "10.0800 EUR / 2 vCPU = 5.0400 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": []
    },
    "year_one": {
-    "amount_ex_vat_eur": 100.8,
-    "amount_inc_vat_eur": 120.0,
-    "formula": "3 months at the promotional rate + 9 months at the renewal rate. Ex VAT: 3 x 3.36 + 9 x 10.08 = 100.80 EUR. Inc VAT at 19 percent: 3 x 4.00 + 9 x 12.00 = 120.00 EUR.",
-    "setup_fee": "EUR 0.00. The card shows a struck-through 'Einrichtung 10 EUR', and the card's published saving only reconciles with the setup fee waived (see promo_to_renewal_jump).",
-    "months_at_promo_rate": 3,
+    "amount_ex_vat_eur": 129.36,
+    "amount_inc_vat_eur": 154.0,
+    "formula": "Not promotional. 12 months at the standing rate + the one-off setup fee. Ex VAT: 12 x 10.08 + 8.40 = 129.36 EUR. Inc VAT at 19 percent: 12 x 12.00 + 10.00 = 154.00 EUR.",
+    "setup_fee": "EUR 10.00 inc VAT, EUR 8.40 ex VAT. The card shows 'Einrichtung 10 EUR', no longer struck through (checked 2026-12-13).",
     "url": "https://www.ionos.de/server/vps"
    },
    "year_two": {
     "amount_ex_vat_eur": 120.96,
     "amount_inc_vat_eur": 144.0,
-    "formula": "12 months at the renewal rate. Ex VAT: 12 x 10.08 = 120.96 EUR. Inc VAT: 12 x 12.00 = 144.00 EUR.",
+    "formula": "12 months at the standing rate. Ex VAT: 12 x 10.08 = 120.96 EUR. Inc VAT: 12 x 12.00 = 144.00 EUR.",
     "url": "https://www.ionos.de/server/vps"
    },
    "promo_to_renewal_jump": {
-    "monthly_multiple": 3.0,
-    "monthly_delta_inc_vat_eur": 8.0,
-    "year_two_over_year_one": 1.2,
-    "formula": "Renewal 12.00 / promotional 4.00 = 3.00x per month. Year two 144.00 / year one 120.00 = 1.20x.",
-    "corroboration": "The card prints 'Sparen Sie 34 EUR'. 3 x (12.00 - 4.00) + 10.00 waived setup = 34.00 reproduces it, which confirms 12.00 as the regular monthly rate."
+    "monthly_multiple": 1.0,
+    "monthly_delta_inc_vat_eur": 0.0,
+    "year_two_over_year_one": 0.94,
+    "formula": "No introductory rate, so the monthly price does not step up. Year two is lower than year one only by the setup fee: 144.00 / 154.00 = 0.94x."
    },
    "with_1tb_egress": {
     "scenario": "1 TB (1,000 GB decimal) of outbound internet traffic per month, added to this plan",
@@ -1446,18 +1444,18 @@
     "caveat": "Do not carry the IONOS CLOUD ladder across. That is a different product: 2 TB per contract per month free, then USD 0.036 per GB. The VPS product recorded here is unmetered.",
     "url": "https://www.ionos.de/server/vps",
     "plan_plus_1tb_eur_month": 10.08,
-    "plan_plus_1tb_formula": "10.08 EUR (renewal, ex VAT) + 0.00 EUR (1 TB egress) = 10.08 EUR per month",
+    "plan_plus_1tb_formula": "10.08 EUR (standing price, ex VAT) + 0.00 EUR (1 TB egress) = 10.08 EUR per month",
     "egress_share_of_total_pct": 0.0
    },
    "flags": [],
    "source_notes": {
-    "price_note": "Checked 2026-11-15. The page's embedded price data for article tariff-core-vps-linux-m-plus gives a struck-through 12 EUR, a live price of 4 EUR /Monat 'fuer 3 Monate', a struck-through 'Einrichtung 10 EUR' and 'Sparen Sie 34 EUR'. The card lists 2 vCores, 4 GB RAM. The page was rebuilt since 2026-08-18 and no longer carries net figures, the tax rate or the minimum term in its payload. On 2026-08-18 the figures were EUR 3.00 now and EUR 9.00 at renewal, with 4 vCPU.",
-    "renewal_note": "12.00 EUR inc VAT per month (10.08 ex VAT, computed) is the regular price shown struck through on the card. The page prints no explicit 'danach' sentence; the published euro saving reconciles only with this reading (see promo_to_renewal_jump.corroboration).",
+    "price_note": "Checked 2026-12-13. The page's embedded price data for article tariff-core-vps-linux-m-plus gives 'Dauerhaft nur', 12 EUR /Monat, 'monatlich kuendbar' and 'Einrichtung 10 EUR', with nothing struck through. The card lists 2 vCores, 4 GB RAM, 120 GB NVMe. On 2026-11-15 the same plan was EUR 4.00 for 3 months, then EUR 12.00, with the setup fee waived.",
+    "renewal_note": "12.00 EUR inc VAT per month (10.08 ex VAT, computed) is the standing price: the card says 'Dauerhaft nur' and shows no later rate.",
     "vat_note": "Explicit on the page: \"Preise inkl. MwSt. Angebote sind nur fuer begrenzte Zeit gueltig und sind teils abhaengig von Mindestvertragslaufzeiten.\" The recorded amounts are gross at a 19 percent tax rate; net equivalents are given in the price note.",
     "transfer_note": "No volume allowance. The page states \"Unbegrenzt Traffic bis zu 1 Gbit/s\" on the plan block and, in the feature table, \"Unbegrenzter Traffic\" with \"Externe Anbindung des Servers mit bis zu 1 Gbit/s\".",
     "included_note": "One IPv4 address per server included, additional IPv4 at 5 EUR per month each; one IPv6 /80 network included; 2 mailboxes; SSL wildcard certificate; backup optional from 6 cents per GB per month; Plesk Obsidian 5 EUR per month. Datacentre choice is EU, USA or UK."
    },
-   "verified_on": "2026-11-29"
+   "verified_on": "2026-12-13"
   },
   {
    "id": "ionos--vps-l+",
@@ -1465,26 +1463,26 @@
    "segment": "vps_eu",
    "category": "vps",
    "plan_name": "VPS L+ (Linux)",
-   "ranking_caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.7350 per GB of RAM ex VAT; from month 4 it is EUR 2.3112. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed.",
+   "ranking_caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 22 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure.",
    "alternative_commitment_pricing": null,
    "jurisdiction_of_seller": "DE",
    "jurisdiction_note": "Country of the contracting legal entity, from providers-merged.json. Not the location of the servers. Switzerland (Infomaniak, Exoscale) is not in the EU.",
    "legal_entity": "IONOS SE",
    "url": "https://www.ionos.de/server/vps",
-   "captured_on": "2026-11-15",
+   "captured_on": "2026-12-13",
    "price": {
-    "amount": 7.0,
+    "amount": 22.0,
     "currency": "EUR",
     "period": "month",
     "vat": "inc",
-    "commitment": "annual",
+    "commitment": "monthly",
     "url": "https://www.ionos.de/server/vps",
-    "captured_on": "2026-11-15"
+    "captured_on": "2026-12-13"
    },
-   "price_ex_vat_eur": 5.88,
-   "price_ex_vat_basis": "derived here: gross / 1.19 at the 19 percent rate the page states. The page no longer carries IONOS's own net figures (checked 2026-11-15).",
-   "vat_note": "Quoted INC VAT at 19 percent: EUR 7.00 gross now, EUR 22.00 gross at renewal. The ex-VAT equivalents used for every normalisation here, EUR 5.88 and EUR 18.49, are gross / 1.19 computed here. Until 2026-08-18 the page's Next.js payload carried IONOS's own net figures; the rebuilt page checked on 2026-11-15 does not. IONOS is the only provider in this file that quotes inc-VAT, and comparing its gross figure against an ex-VAT competitor overstates IONOS by 19 percent.",
-   "is_promotional": true,
+   "price_ex_vat_eur": 18.49,
+   "price_ex_vat_basis": "derived here: gross / 1.19 at 19 percent German VAT. The page states 'Preise inkl. MwSt.' and carries no net figures (checked 2026-12-13).",
+   "vat_note": "Quoted INC VAT at 19 percent: EUR 22.00 gross. The ex-VAT equivalent used for every normalisation here, EUR 18.49, is gross / 1.19 computed here. IONOS is the only provider in this file that quotes inc-VAT, and comparing its gross figure against an ex-VAT competitor overstates IONOS by 19 percent.",
+   "is_promotional": false,
    "renewal": {
     "amount": 22.0,
     "currency": "EUR",
@@ -1510,42 +1508,40 @@
     "basis_price_eur_month": 18.49,
     "basis": "renewal price, ex VAT",
     "eur_per_gb_ram_month": 2.3113,
-    "eur_per_gb_ram_formula": "18.4900 EUR / 8 GB RAM = 2.3112 EUR per GB per month",
+    "eur_per_gb_ram_formula": "18.4900 EUR / 8 GB RAM = 2.3113 EUR per GB per month",
     "eur_per_vcpu_month": 4.6225,
     "eur_per_vcpu_formula": "18.4900 EUR / 4 vCPU = 4.6225 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": []
    },
    "normalised_on_current_price": {
-    "basis_price_eur_month": 5.88,
+    "basis_price_eur_month": 18.49,
     "basis": "current price as quoted, ex VAT",
-    "eur_per_gb_ram_month": 0.735,
-    "eur_per_gb_ram_formula": "5.8800 EUR / 8 GB RAM = 0.7350 EUR per GB per month",
-    "eur_per_vcpu_month": 1.47,
-    "eur_per_vcpu_formula": "5.8800 EUR / 4 vCPU = 1.4700 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 2.3113,
+    "eur_per_gb_ram_formula": "18.4900 EUR / 8 GB RAM = 2.3113 EUR per GB per month",
+    "eur_per_vcpu_month": 4.6225,
+    "eur_per_vcpu_formula": "18.4900 EUR / 4 vCPU = 4.6225 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": []
    },
    "year_one": {
-    "amount_ex_vat_eur": 184.05,
-    "amount_inc_vat_eur": 219.0,
-    "formula": "3 months at the promotional rate + 9 months at the renewal rate. Ex VAT: 3 x 5.88 + 9 x 18.49 = 184.05 EUR. Inc VAT at 19 percent: 3 x 7.00 + 9 x 22.00 = 219.00 EUR.",
-    "setup_fee": "EUR 0.00. The card shows a struck-through 'Einrichtung 10 EUR', and the card's published saving only reconciles with the setup fee waived (see promo_to_renewal_jump).",
-    "months_at_promo_rate": 3,
+    "amount_ex_vat_eur": 230.28,
+    "amount_inc_vat_eur": 274.0,
+    "formula": "Not promotional. 12 months at the standing rate + the one-off setup fee. Ex VAT: 12 x 18.49 + 8.40 = 230.28 EUR. Inc VAT at 19 percent: 12 x 22.00 + 10.00 = 274.00 EUR.",
+    "setup_fee": "EUR 10.00 inc VAT, EUR 8.40 ex VAT. The card shows 'Einrichtung 10 EUR', no longer struck through (checked 2026-12-13).",
     "url": "https://www.ionos.de/server/vps"
    },
    "year_two": {
     "amount_ex_vat_eur": 221.88,
     "amount_inc_vat_eur": 264.0,
-    "formula": "12 months at the renewal rate. Ex VAT: 12 x 18.49 = 221.88 EUR. Inc VAT: 12 x 22.00 = 264.00 EUR.",
+    "formula": "12 months at the standing rate. Ex VAT: 12 x 18.49 = 221.88 EUR. Inc VAT: 12 x 22.00 = 264.00 EUR.",
     "url": "https://www.ionos.de/server/vps"
    },
    "promo_to_renewal_jump": {
-    "monthly_multiple": 3.14,
-    "monthly_delta_inc_vat_eur": 15.0,
-    "year_two_over_year_one": 1.21,
-    "formula": "Renewal 22.00 / promotional 7.00 = 3.14x per month. Year two 264.00 / year one 219.00 = 1.21x.",
-    "corroboration": "The card prints 'Sparen Sie 55 EUR'. 3 x (22.00 - 7.00) + 10.00 waived setup = 55.00 reproduces it, which confirms 22.00 as the regular monthly rate."
+    "monthly_multiple": 1.0,
+    "monthly_delta_inc_vat_eur": 0.0,
+    "year_two_over_year_one": 0.96,
+    "formula": "No introductory rate, so the monthly price does not step up. Year two is lower than year one only by the setup fee: 264.00 / 274.00 = 0.96x."
    },
    "with_1tb_egress": {
     "scenario": "1 TB (1,000 GB decimal) of outbound internet traffic per month, added to this plan",
@@ -1560,56 +1556,56 @@
     "caveat": "Do not carry the IONOS CLOUD ladder across. That is a different product: 2 TB per contract per month free, then USD 0.036 per GB. The VPS product recorded here is unmetered.",
     "url": "https://www.ionos.de/server/vps",
     "plan_plus_1tb_eur_month": 18.49,
-    "plan_plus_1tb_formula": "18.49 EUR (renewal, ex VAT) + 0.00 EUR (1 TB egress) = 18.49 EUR per month",
+    "plan_plus_1tb_formula": "18.49 EUR (standing price, ex VAT) + 0.00 EUR (1 TB egress) = 18.49 EUR per month",
     "egress_share_of_total_pct": 0.0
    },
    "flags": [],
    "source_notes": {
-    "price_note": "Checked 2026-11-15. The page's embedded price data for article tariff-core-vps-linux-l-plus gives a struck-through 22 EUR, a live price of 7 EUR /Monat 'fuer 3 Monate', a struck-through 'Einrichtung 10 EUR' and 'Sparen Sie 55 EUR'. The card lists 4 vCores, 8 GB RAM. The page was rebuilt since 2026-08-18 and no longer carries net figures, the tax rate or the minimum term in its payload. On 2026-08-18 the figures were EUR 5.00 now and EUR 18.00 at renewal, with 6 vCPU.",
-    "renewal_note": "22.00 EUR inc VAT per month (18.49 ex VAT, computed) is the regular price shown struck through on the card. The page prints no explicit 'danach' sentence; the published euro saving reconciles only with this reading (see promo_to_renewal_jump.corroboration).",
+    "price_note": "Checked 2026-12-13. The page's embedded price data for article tariff-core-vps-linux-l-plus gives 'Dauerhaft nur', 22 EUR /Monat, 'monatlich kuendbar' and 'Einrichtung 10 EUR', with nothing struck through. The card lists 4 vCores, 8 GB RAM, 240 GB NVMe. On 2026-11-15 the same plan was EUR 7.00 for 3 months, then EUR 22.00, with the setup fee waived.",
+    "renewal_note": "22.00 EUR inc VAT per month (18.49 ex VAT, computed) is the standing price: the card says 'Dauerhaft nur' and shows no later rate.",
     "vat_note": "\"Preise inkl. MwSt.\" Gross figures at 19 percent; net equivalents in the price note.",
     "transfer_note": "\"Unbegrenzter Traffic\", external connection up to 1 Gbit/s. No volume allowance stated.",
     "included_note": "As VPS M+: one IPv4 included, extra IPv4 5 EUR per month, IPv6 /80 network, optional backup from 6 cents per GB per month."
    },
-   "verified_on": "2026-11-29"
+   "verified_on": "2026-12-13"
   },
   {
-   "id": "ionos--vps-xxl+",
+   "id": "ionos--vps-xl+",
    "provider": "IONOS",
    "segment": "vps_eu",
    "category": "vps",
-   "plan_name": "VPS XXL+ (Linux)",
-   "ranking_caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.5954 per GB of RAM ex VAT; from month 4 it is EUR 2.0658. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed.",
+   "plan_name": "VPS XL+ (Linux)",
+   "ranking_caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 41 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure.",
    "alternative_commitment_pricing": null,
    "jurisdiction_of_seller": "DE",
    "jurisdiction_note": "Country of the contracting legal entity, from providers-merged.json. Not the location of the servers. Switzerland (Infomaniak, Exoscale) is not in the EU.",
    "legal_entity": "IONOS SE",
    "url": "https://www.ionos.de/server/vps",
-   "captured_on": "2026-11-15",
+   "captured_on": "2026-12-13",
    "price": {
-    "amount": 17.0,
+    "amount": 41.0,
     "currency": "EUR",
     "period": "month",
     "vat": "inc",
-    "commitment": "annual",
+    "commitment": "monthly",
     "url": "https://www.ionos.de/server/vps",
-    "captured_on": "2026-11-15"
+    "captured_on": "2026-12-13"
    },
-   "price_ex_vat_eur": 14.29,
-   "price_ex_vat_basis": "derived here: gross / 1.19 at the 19 percent rate the page states. The page no longer carries IONOS's own net figures (checked 2026-11-15).",
-   "vat_note": "Quoted INC VAT at 19 percent: EUR 17.00 gross now, EUR 59.00 gross at renewal. The ex-VAT equivalents used for every normalisation here, EUR 14.29 and EUR 49.58, are gross / 1.19 computed here. Until 2026-08-18 the page's Next.js payload carried IONOS's own net figures; the rebuilt page checked on 2026-11-15 does not. IONOS is the only provider in this file that quotes inc-VAT, and comparing its gross figure against an ex-VAT competitor overstates IONOS by 19 percent.",
-   "is_promotional": true,
+   "price_ex_vat_eur": 34.45,
+   "price_ex_vat_basis": "derived here: gross / 1.19 at 19 percent German VAT. The page states 'Preise inkl. MwSt.' and carries no net figures (checked 2026-12-13).",
+   "vat_note": "Quoted INC VAT at 19 percent: EUR 41.00 gross. The ex-VAT equivalent used for every normalisation here, EUR 34.45, is gross / 1.19 computed here. IONOS is the only provider in this file that quotes inc-VAT, and comparing its gross figure against an ex-VAT competitor overstates IONOS by 19 percent.",
+   "is_promotional": false,
    "renewal": {
-    "amount": 59.0,
+    "amount": 41.0,
     "currency": "EUR",
     "period": "month",
     "url": "https://www.ionos.de/server/vps",
-    "ex_vat_eur": 49.58
+    "ex_vat_eur": 34.45
    },
    "specs": {
-    "vcpu": 12,
-    "ram_gb": 24,
-    "storage_gb": 720,
+    "vcpu": 8,
+    "ram_gb": 16,
+    "storage_gb": 480,
     "storage_type": "NVMe SSD",
     "transfer_tb": null,
     "sites_included": null,
@@ -1621,45 +1617,43 @@
     "monthly_visits"
    ],
    "normalised_on_renewal": {
-    "basis_price_eur_month": 49.58,
+    "basis_price_eur_month": 34.45,
     "basis": "renewal price, ex VAT",
-    "eur_per_gb_ram_month": 2.0658,
-    "eur_per_gb_ram_formula": "49.5800 EUR / 24 GB RAM = 2.0658 EUR per GB per month",
-    "eur_per_vcpu_month": 4.1317,
-    "eur_per_vcpu_formula": "49.5800 EUR / 12 vCPU = 4.1317 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 2.1531,
+    "eur_per_gb_ram_formula": "34.4500 EUR / 16 GB RAM = 2.1531 EUR per GB per month",
+    "eur_per_vcpu_month": 4.3063,
+    "eur_per_vcpu_formula": "34.4500 EUR / 8 vCPU = 4.3063 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": []
    },
    "normalised_on_current_price": {
-    "basis_price_eur_month": 14.29,
+    "basis_price_eur_month": 34.45,
     "basis": "current price as quoted, ex VAT",
-    "eur_per_gb_ram_month": 0.5954,
-    "eur_per_gb_ram_formula": "14.2900 EUR / 24 GB RAM = 0.5954 EUR per GB per month",
-    "eur_per_vcpu_month": 1.1908,
-    "eur_per_vcpu_formula": "14.2900 EUR / 12 vCPU = 1.1908 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 2.1531,
+    "eur_per_gb_ram_formula": "34.4500 EUR / 16 GB RAM = 2.1531 EUR per GB per month",
+    "eur_per_vcpu_month": 4.3063,
+    "eur_per_vcpu_formula": "34.4500 EUR / 8 vCPU = 4.3063 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": []
    },
    "year_one": {
-    "amount_ex_vat_eur": 489.09,
-    "amount_inc_vat_eur": 582.0,
-    "formula": "3 months at the promotional rate + 9 months at the renewal rate. Ex VAT: 3 x 14.29 + 9 x 49.58 = 489.09 EUR. Inc VAT at 19 percent: 3 x 17.00 + 9 x 59.00 = 582.00 EUR.",
-    "setup_fee": "EUR 0.00. The card shows a struck-through 'Einrichtung 10 EUR', and the card's published saving only reconciles with the setup fee waived (see promo_to_renewal_jump).",
-    "months_at_promo_rate": 3,
+    "amount_ex_vat_eur": 421.8,
+    "amount_inc_vat_eur": 502.0,
+    "formula": "Not promotional. 12 months at the standing rate + the one-off setup fee. Ex VAT: 12 x 34.45 + 8.40 = 421.80 EUR. Inc VAT at 19 percent: 12 x 41.00 + 10.00 = 502.00 EUR.",
+    "setup_fee": "EUR 10.00 inc VAT, EUR 8.40 ex VAT. The card shows 'Einrichtung 10 EUR', no longer struck through (checked 2026-12-13).",
     "url": "https://www.ionos.de/server/vps"
    },
    "year_two": {
-    "amount_ex_vat_eur": 594.96,
-    "amount_inc_vat_eur": 708.0,
-    "formula": "12 months at the renewal rate. Ex VAT: 12 x 49.58 = 594.96 EUR. Inc VAT: 12 x 59.00 = 708.00 EUR.",
+    "amount_ex_vat_eur": 413.4,
+    "amount_inc_vat_eur": 492.0,
+    "formula": "12 months at the standing rate. Ex VAT: 12 x 34.45 = 413.40 EUR. Inc VAT: 12 x 41.00 = 492.00 EUR.",
     "url": "https://www.ionos.de/server/vps"
    },
    "promo_to_renewal_jump": {
-    "monthly_multiple": 3.47,
-    "monthly_delta_inc_vat_eur": 42.0,
-    "year_two_over_year_one": 1.22,
-    "formula": "Renewal 59.00 / promotional 17.00 = 3.47x per month. Year two 708.00 / year one 582.00 = 1.22x.",
-    "corroboration": "The card prints 'Sparen Sie 136 EUR'. 3 x (59.00 - 17.00) + 10.00 waived setup = 136.00 reproduces it, which confirms 59.00 as the regular monthly rate."
+    "monthly_multiple": 1.0,
+    "monthly_delta_inc_vat_eur": 0.0,
+    "year_two_over_year_one": 0.98,
+    "formula": "No introductory rate, so the monthly price does not step up. Year two is lower than year one only by the setup fee: 492.00 / 502.00 = 0.98x."
    },
    "with_1tb_egress": {
     "scenario": "1 TB (1,000 GB decimal) of outbound internet traffic per month, added to this plan",
@@ -1673,19 +1667,19 @@
     "arithmetic": "The VPS card states 'Unbegrenzter Traffic' with an uplink of up to 1 Gbit/s and no volume figure, so 1,000 GB x EUR 0.00 = EUR 0.00.",
     "caveat": "Do not carry the IONOS CLOUD ladder across. That is a different product: 2 TB per contract per month free, then USD 0.036 per GB. The VPS product recorded here is unmetered.",
     "url": "https://www.ionos.de/server/vps",
-    "plan_plus_1tb_eur_month": 49.58,
-    "plan_plus_1tb_formula": "49.58 EUR (renewal, ex VAT) + 0.00 EUR (1 TB egress) = 49.58 EUR per month",
+    "plan_plus_1tb_eur_month": 34.45,
+    "plan_plus_1tb_formula": "34.45 EUR (standing price, ex VAT) + 0.00 EUR (1 TB egress) = 34.45 EUR per month",
     "egress_share_of_total_pct": 0.0
    },
    "flags": [],
    "source_notes": {
-    "price_note": "Checked 2026-11-15. The page's embedded price data for article tariff-core-vps-linux-xxl-plus gives a struck-through 59 EUR, a live price of 17 EUR /Monat 'fuer 3 Monate', a struck-through 'Einrichtung 10 EUR' and 'Sparen Sie 136 EUR'. The card lists 12 vCores, 24 GB RAM. The page was rebuilt since 2026-08-18 and no longer carries net figures, the tax rate or the minimum term in its payload. On 2026-08-18 the figures were EUR 15.00 now and EUR 58.00 at renewal, with 12 vCPU.",
-    "renewal_note": "59.00 EUR inc VAT per month (49.58 ex VAT, computed) is the regular price shown struck through on the card. The page prints no explicit 'danach' sentence; the published euro saving reconciles only with this reading (see promo_to_renewal_jump.corroboration).",
+    "price_note": "Checked 2026-12-13. The page's embedded price data for article tariff-core-vps-linux-xl-plus gives 'Dauerhaft nur', 41 EUR /Monat, 'monatlich kuendbar' and 'Einrichtung 10 EUR', with nothing struck through. The card lists 8 vCores, 16 GB RAM, 480 GB NVMe. This row replaces VPS XXL+ (12 vCores, 24 GB RAM, EUR 59.00), which the page stopped listing between 2026-11-15 and 2026-11-29. XL+ is now the largest plan on it.",
+    "renewal_note": "41.00 EUR inc VAT per month (34.45 ex VAT, computed) is the standing price: the card says 'Dauerhaft nur' and shows no later rate.",
     "vat_note": "\"Preise inkl. MwSt.\" Gross figures at 19 percent; net equivalents in the price note.",
     "transfer_note": "\"Unbegrenzter Traffic\", external connection up to 1 Gbit/s. No volume allowance stated.",
     "included_note": "As VPS M+: one IPv4 included, extra IPv4 5 EUR per month, IPv6 /80 network, optional backup from 6 cents per GB per month."
    },
-   "verified_on": "2026-11-15"
+   "verified_on": "2026-12-13"
   },
   {
    "id": "infomaniak--vps-lite-1-vcpu",
@@ -3858,27 +3852,27 @@
    "jurisdiction_of_seller": "US",
    "region": "West Europe (westeurope). Microsoft's regions list gives the physical location as Netherlands, geography Europe: https://learn.microsoft.com/azure/reliability/regions-list",
    "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
-   "captured_on": "2026-11-15",
+   "captured_on": "2026-12-13",
    "price": {
-    "amount": 31.4556,
+    "amount": 31.9402,
     "currency": "EUR",
     "period": "month",
     "vat": null,
     "commitment": null,
     "commitment_meaning": "null here means no commitment is required, not that the plan fails to express one.",
     "amount_source": "derived",
-    "derivation": "USD 0.048 per hour (unchanged since 2026-08-18, Azure Retail Prices API, westeurope, Consumption) x 730 hours x 0.897706, Microsoft's own USD to EUR conversion for this month, from https://azure.microsoft.com/api/v2/currencies/ (the currency table the pricing page loads), eur.modernConversion 0.8977063602495623681493783383, read 2026-11-15. The pricing page's EUR monthly is this same product: the 2026-08-18 figure equals USD 0.048 x 730 x 0.878619.",
+    "derivation": "USD 0.048 per hour (unchanged since 2026-08-18, Azure Retail Prices API, westeurope, Consumption) x 730 hours x 0.911535, Microsoft's own USD to EUR conversion for this month, from https://azure.microsoft.com/api/v2/currencies/ (the currency table the pricing page loads), eur.modernConversion 0.9115354815186181, read 2026-12-13. The pricing page's EUR monthly is this same product: the 2026-08-18 figure equals USD 0.048 x 730 x 0.878619.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
-    "captured_on": "2026-11-15"
+    "captured_on": "2026-12-13"
    },
    "hourly": {
-    "amount": 0.0431,
+    "amount": 0.0438,
     "currency": "EUR",
     "unit": "hour",
     "amount_source": "derived",
-    "read_from": "USD 0.048 x 0.897706, rounded to 4 decimals as the page displays it"
+    "read_from": "USD 0.048 x 0.911535, rounded to 4 decimals as the page displays it"
    },
-   "price_ex_vat_eur": 31.4556,
+   "price_ex_vat_eur": 31.9402,
    "price_ex_vat_basis": "as quoted, EUR, but the EUR figure is Microsoft's own monthly USD conversion, not a transacting rate",
    "vat_note": "Recorded null deliberately. The Azure Linux virtual machines pricing page carries no statement of VAT or tax treatment anywhere in its rendered text; the only price footnote concerns exchange rates, not tax. Microsoft's invoice documentation describes Tax as a line added on top of the Subtotal, which is 'Total before taxes' (https://learn.microsoft.com/partner-center/billing/understand-your-invoice), and that is consistent with list prices being ex-tax, but it is documentation about invoices rather than a statement on the price page. No Microsoft page located on 2026-08-18 states the VAT treatment of the listed price, so this is recorded as unknown rather than assumed.",
    "is_promotional": false,
@@ -3898,41 +3892,41 @@
     "monthly_visits"
    ],
    "normalised_on_renewal": {
-    "basis_price_eur_month": 31.4556,
+    "basis_price_eur_month": 31.9402,
     "basis": "current on-demand price (EUR)",
-    "eur_per_gb_ram_month": 7.8639,
-    "eur_per_gb_ram_formula": "31.4556 EUR / 4 GB RAM = 7.8639 EUR per GB per month",
-    "eur_per_vcpu_month": 15.7278,
-    "eur_per_vcpu_formula": "31.4556 EUR / 2 vCPU = 15.7278 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 7.9851,
+    "eur_per_gb_ram_formula": "31.9402 EUR / 4 GB RAM = 7.9851 EUR per GB per month",
+    "eur_per_vcpu_month": 15.9701,
+    "eur_per_vcpu_formula": "31.9402 EUR / 2 vCPU = 15.9701 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": [
      "storage_gb is 0 and that IS a zero, not a blank: these instance prices include no boot disk at all."
     ]
    },
    "normalised_on_current_price": {
-    "basis_price_eur_month": 31.4556,
+    "basis_price_eur_month": 31.9402,
     "basis": "current on-demand price (EUR)",
-    "eur_per_gb_ram_month": 7.8639,
-    "eur_per_gb_ram_formula": "31.4556 EUR / 4 GB RAM = 7.8639 EUR per GB per month",
-    "eur_per_vcpu_month": 15.7278,
-    "eur_per_vcpu_formula": "31.4556 EUR / 2 vCPU = 15.7278 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 7.9851,
+    "eur_per_gb_ram_formula": "31.9402 EUR / 4 GB RAM = 7.9851 EUR per GB per month",
+    "eur_per_vcpu_month": 15.9701,
+    "eur_per_vcpu_formula": "31.9402 EUR / 2 vCPU = 15.9701 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": [
      "storage_gb is 0 and that IS a zero, not a blank: these instance prices include no boot disk at all."
     ]
    },
    "year_one": {
-    "amount": 377.47,
+    "amount": 383.28,
     "currency": "EUR",
-    "amount_eur": 377.47,
-    "formula": "Not promotional. 12 x 31.4556 EUR = 377.47 EUR.",
+    "amount_eur": 383.28,
+    "formula": "Not promotional. 12 x 31.9402 EUR = 383.28 EUR.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/"
    },
    "year_two": {
-    "amount": 377.47,
+    "amount": 383.28,
     "currency": "EUR",
-    "amount_eur": 377.47,
-    "formula": "Not promotional, so year two equals year one. On-demand pricing has no term and no introductory period. 12 x 31.4556 EUR = 377.47 EUR.",
+    "amount_eur": 383.28,
+    "formula": "Not promotional, so year two equals year one. On-demand pricing has no term and no introductory period. 12 x 31.9402 EUR = 383.28 EUR.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/"
    },
    "promo_to_renewal_jump": {
@@ -3951,27 +3945,28 @@
     "arithmetic": "The bandwidth page states 'Note: 1 TB = 1,000 GB', so no binary conversion. Free allowance 100 GB per account. Chargeable = 900 GB in the 'Next 10 TB/Month' band for a European source: 900 x USD 0.087 = USD 78.30.",
     "caveat": "Choosing 'Routing preference transit ISP network' instead of the Microsoft premium global network gives 900 x USD 0.080 = USD 72.00. Note the mismatch of units: the VM price is quoted in EUR and the egress rate in USD, so any combined figure crosses a currency boundary.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/",
-    "plan_plus_1tb_eur_month": 104.08,
-    "plan_plus_1tb_formula": "EUR 31.46 instance + EUR 72.62 egress = EUR 104.08 per month",
-    "egress_multiple_of_instance": 2.31,
-    "egress_multiple_formula": "EUR 72.62 egress / EUR 31.46 instance = 2.31x",
-    "egress_share_of_total_pct": 69.8
+    "plan_plus_1tb_eur_month": 104.56,
+    "plan_plus_1tb_formula": "EUR 31.94 instance + EUR 72.62 egress = EUR 104.56 per month",
+    "egress_multiple_of_instance": 2.27,
+    "egress_multiple_formula": "EUR 72.62 egress / EUR 31.94 instance = 2.27x",
+    "egress_share_of_total_pct": 69.5
    },
    "flags": [
     "COMPONENT, NOT A PRODUCT. This price buys compute and RAM only. It excludes the boot disk, outbound transfer, a public IPv4 address, load balancing, backups, snapshots and support above the free tier. Every one of those is a separate meter. Providers in the VPS and shared categories bundle most of them into the headline figure.",
     "VAT TREATMENT UNKNOWN: no Microsoft page located on the capture date states whether the listed price is inclusive or exclusive of VAT."
    ],
    "extra": {
-    "reconciliation_caveat": "The displayed hourly (0.0431) times 730 is 31.4630, against the monthly 31.4556: the monthly is computed from the unrounded rate. The gap is rounding.",
-    "hourly_x_730": 31.463
+    "reconciliation_caveat": "The displayed hourly (0.0438) times 730 is 31.9740, against the monthly 31.9402: the monthly is computed from the unrounded rate. The gap is rounding.",
+    "hourly_x_730": 31.974
    },
    "source_notes": {
+    "rate_note": "The EUR figure moves when Microsoft resets its monthly rate. The rate is modernConversion in the 'Euro Zone' entry of https://azure.microsoft.com/api/v2/currencies/",
     "currency_note": "IMPORTANT. The EUR figure is a converted estimate, not a transacting rate. The page footnote states: 'Prices are calculated based on US dollars and converted using London closing spot rates that are captured in the two business days prior to the last business day of the previous month end... This rate applies to all transactions during the upcoming month.' Microsoft's Retail Prices API documentation is blunter: 'The currency that Microsoft uses to price all Azure services is USD. Prices shown in USD currency are Microsoft retail prices. Other non-USD prices returned by the API are for your reference to help you estimate budget expenses.' The EUR figure therefore moves monthly with the exchange rate even when the underlying USD price does not change.",
     "spec_notes": "Burstable. Microsoft documents Standard_B2ls_v2 at 30 percent base CPU performance, 60 initial credits, 36 credits banked per hour, 864 maximum banked credits (https://learn.microsoft.com/azure/virtual-machines/sizes/general-purpose/bsv2-series). Chosen as the primary Azure record because it is the currently listed small general-purpose burstable size and carries the same USD hourly rate as the previous-generation B2s the brief named.",
     "renewal_note": "Not applicable. Pay-as-you-go has no term and no introductory rate, so there is no second-year price. The same rate applies until Microsoft changes the price list or the EUR conversion rate resets at the start of a month.",
     "page_availability_observation": null
    },
-   "verified_on": "2026-11-29"
+   "verified_on": "2026-12-13"
   },
   {
    "id": "microsoft--azure-virtual-machines-b2ts-v2-standard_b2ts_v2",
@@ -3984,27 +3979,27 @@
    "jurisdiction_of_seller": "US",
    "region": "West Europe (westeurope), Netherlands",
    "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
-   "captured_on": "2026-11-15",
+   "captured_on": "2026-12-13",
    "price": {
-    "amount": 7.8639,
+    "amount": 7.9851,
     "currency": "EUR",
     "period": "month",
     "vat": null,
     "commitment": null,
     "commitment_meaning": "null here means no commitment is required, not that the plan fails to express one.",
     "amount_source": "derived",
-    "derivation": "USD 0.012 per hour (unchanged since 2026-08-18, Azure Retail Prices API, westeurope, Consumption) x 730 hours x 0.897706, Microsoft's own USD to EUR conversion for this month, from https://azure.microsoft.com/api/v2/currencies/ (the currency table the pricing page loads), eur.modernConversion 0.8977063602495623681493783383, read 2026-11-15. The pricing page's EUR monthly is this same product: the 2026-08-18 figure equals USD 0.012 x 730 x 0.878619.",
+    "derivation": "USD 0.012 per hour (unchanged since 2026-08-18, Azure Retail Prices API, westeurope, Consumption) x 730 hours x 0.911535, Microsoft's own USD to EUR conversion for this month, from https://azure.microsoft.com/api/v2/currencies/ (the currency table the pricing page loads), eur.modernConversion 0.9115354815186181, read 2026-12-13. The pricing page's EUR monthly is this same product: the 2026-08-18 figure equals USD 0.012 x 730 x 0.878619.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
-    "captured_on": "2026-11-15"
+    "captured_on": "2026-12-13"
    },
    "hourly": {
-    "amount": 0.0108,
+    "amount": 0.0109,
     "currency": "EUR",
     "unit": "hour",
     "amount_source": "derived",
-    "read_from": "USD 0.012 x 0.897706, rounded to 4 decimals as the page displays it"
+    "read_from": "USD 0.012 x 0.911535, rounded to 4 decimals as the page displays it"
    },
-   "price_ex_vat_eur": 7.8639,
+   "price_ex_vat_eur": 7.9851,
    "price_ex_vat_basis": "as quoted, EUR, but the EUR figure is Microsoft's own monthly USD conversion, not a transacting rate",
    "vat_note": "Recorded null for the same reason as the B2ls v2 record: the pricing page states no VAT treatment.",
    "is_promotional": false,
@@ -4024,41 +4019,41 @@
     "monthly_visits"
    ],
    "normalised_on_renewal": {
-    "basis_price_eur_month": 7.8639,
+    "basis_price_eur_month": 7.9851,
     "basis": "current on-demand price (EUR)",
-    "eur_per_gb_ram_month": 7.8639,
-    "eur_per_gb_ram_formula": "7.8639 EUR / 1 GB RAM = 7.8639 EUR per GB per month",
-    "eur_per_vcpu_month": 3.932,
-    "eur_per_vcpu_formula": "7.8639 EUR / 2 vCPU = 3.9320 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 7.9851,
+    "eur_per_gb_ram_formula": "7.9851 EUR / 1 GB RAM = 7.9851 EUR per GB per month",
+    "eur_per_vcpu_month": 3.9926,
+    "eur_per_vcpu_formula": "7.9851 EUR / 2 vCPU = 3.9926 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": [
      "storage_gb is 0 and that IS a zero, not a blank: these instance prices include no boot disk at all."
     ]
    },
    "normalised_on_current_price": {
-    "basis_price_eur_month": 7.8639,
+    "basis_price_eur_month": 7.9851,
     "basis": "current on-demand price (EUR)",
-    "eur_per_gb_ram_month": 7.8639,
-    "eur_per_gb_ram_formula": "7.8639 EUR / 1 GB RAM = 7.8639 EUR per GB per month",
-    "eur_per_vcpu_month": 3.932,
-    "eur_per_vcpu_formula": "7.8639 EUR / 2 vCPU = 3.9320 EUR per vCPU per month",
+    "eur_per_gb_ram_month": 7.9851,
+    "eur_per_gb_ram_formula": "7.9851 EUR / 1 GB RAM = 7.9851 EUR per GB per month",
+    "eur_per_vcpu_month": 3.9926,
+    "eur_per_vcpu_formula": "7.9851 EUR / 2 vCPU = 3.9926 EUR per vCPU per month",
     "excluded_from": [],
     "exclusion_reasons": [
      "storage_gb is 0 and that IS a zero, not a blank: these instance prices include no boot disk at all."
     ]
    },
    "year_one": {
-    "amount": 94.37,
+    "amount": 95.82,
     "currency": "EUR",
-    "amount_eur": 94.37,
-    "formula": "Not promotional. 12 x 7.8639 EUR = 94.37 EUR.",
+    "amount_eur": 95.82,
+    "formula": "Not promotional. 12 x 7.9851 EUR = 95.82 EUR.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/"
    },
    "year_two": {
-    "amount": 94.37,
+    "amount": 95.82,
     "currency": "EUR",
-    "amount_eur": 94.37,
-    "formula": "Not promotional, so year two equals year one. On-demand pricing has no term and no introductory period. 12 x 7.8639 EUR = 94.37 EUR.",
+    "amount_eur": 95.82,
+    "formula": "Not promotional, so year two equals year one. On-demand pricing has no term and no introductory period. 12 x 7.9851 EUR = 95.82 EUR.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/"
    },
    "promo_to_renewal_jump": {
@@ -4077,27 +4072,28 @@
     "arithmetic": "The bandwidth page states 'Note: 1 TB = 1,000 GB', so no binary conversion. Free allowance 100 GB per account. Chargeable = 900 GB in the 'Next 10 TB/Month' band for a European source: 900 x USD 0.087 = USD 78.30.",
     "caveat": "Choosing 'Routing preference transit ISP network' instead of the Microsoft premium global network gives 900 x USD 0.080 = USD 72.00. Note the mismatch of units: the VM price is quoted in EUR and the egress rate in USD, so any combined figure crosses a currency boundary.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/",
-    "plan_plus_1tb_eur_month": 80.48,
-    "plan_plus_1tb_formula": "EUR 7.86 instance + EUR 72.62 egress = EUR 80.48 per month",
-    "egress_multiple_of_instance": 9.23,
-    "egress_multiple_formula": "EUR 72.62 egress / EUR 7.86 instance = 9.23x",
-    "egress_share_of_total_pct": 90.2
+    "plan_plus_1tb_eur_month": 80.61,
+    "plan_plus_1tb_formula": "EUR 7.99 instance + EUR 72.62 egress = EUR 80.61 per month",
+    "egress_multiple_of_instance": 9.09,
+    "egress_multiple_formula": "EUR 72.62 egress / EUR 7.99 instance = 9.09x",
+    "egress_share_of_total_pct": 90.1
    },
    "flags": [
     "COMPONENT, NOT A PRODUCT. This price buys compute and RAM only. It excludes the boot disk, outbound transfer, a public IPv4 address, load balancing, backups, snapshots and support above the free tier. Every one of those is a separate meter. Providers in the VPS and shared categories bundle most of them into the headline figure.",
     "VAT TREATMENT UNKNOWN: no Microsoft page located on the capture date states whether the listed price is inclusive or exclusive of VAT."
    ],
    "extra": {
-    "reconciliation_caveat": "The displayed hourly (0.0108) times 730 is 7.8840, against the monthly 7.8639: the monthly is computed from the unrounded rate. The gap is rounding.",
-    "hourly_x_730": 7.884
+    "reconciliation_caveat": "The displayed hourly (0.0109) times 730 is 7.9570, against the monthly 7.9851: the monthly is computed from the unrounded rate. The gap is rounding.",
+    "hourly_x_730": 7.957
    },
    "source_notes": {
+    "rate_note": "The EUR figure moves when Microsoft resets its monthly rate. The rate is modernConversion in the 'Euro Zone' entry of https://azure.microsoft.com/api/v2/currencies/",
     "currency_note": "Same converted-estimate caveat as the B2ls v2 record. Microsoft prices Azure in USD and converts to EUR monthly.",
     "spec_notes": "Included because it is the cheapest 2-vCPU size Azure currently lists in West Europe, but it carries 1 GiB of RAM against 2 GiB on the AWS t4g.small and the Google e2-small. Microsoft documents 20 percent base CPU performance, 24 credits banked per hour, 576 maximum banked credits. Azure lists no 2 vCPU / 2 GiB general-purpose size, so no exact like-for-like with the other two providers exists.",
     "renewal_note": "Not applicable. Pay-as-you-go, no term, no introductory rate.",
     "page_availability_observation": null
    },
-   "verified_on": "2026-11-29"
+   "verified_on": "2026-12-13"
   },
   {
    "id": "microsoft--azure-virtual-machines-b2s-standard_b2s-previo",
@@ -4161,7 +4157,7 @@
      "eur_per_vcpu"
     ],
     "exclusion_reasons": [
-     "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.4556 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
+     "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.9402 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
     ]
    },
    "normalised_on_current_price": {
@@ -4176,7 +4172,7 @@
      "eur_per_vcpu"
     ],
     "exclusion_reasons": [
-     "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.4556 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
+     "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.9402 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
     ]
    },
    "year_one": {
@@ -4221,7 +4217,7 @@
    ],
    "extra": {
     "hourly_x_730": 31.974,
-    "comparability_flag": "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.4556 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
+    "comparability_flag": "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.9402 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
    },
    "source_notes": {
     "currency_note": "The EUR value is an API-supplied conversion. Microsoft's own documentation warns: 'Other non-USD prices returned by the API are for your reference to help you estimate budget expenses' and 'The API results don't match the invoice if you try to use the API to reconcile your invoice.'",
@@ -4261,11 +4257,11 @@
    "vat_note": null,
    "is_promotional": true,
    "renewal": {
-    "amount": 0.0431,
+    "amount": 0.0438,
     "currency": "EUR",
     "period": "hour",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/",
-    "note": "After 30 days or once the credit is spent, a B2ls v2 in West Europe reverts to the standard pay-as-you-go rate of EUR 0.0431 per hour, EUR 31.4556 per month (rate of 2026-11-15). There is no separate renewal list: the renewal price is the standard price."
+    "note": "After 30 days or once the credit is spent, a B2ls v2 in West Europe reverts to the standard pay-as-you-go rate of EUR 0.0438 per hour, EUR 31.9402 per month (rate of 2026-12-13). There is no separate renewal list: the renewal price is the standard price."
    },
    "specs": {
     "vcpu": null,
@@ -4326,9 +4322,9 @@
     "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account"
    },
    "year_two": {
-    "amount": 377.47,
+    "amount": 383.28,
     "currency": "EUR",
-    "formula": "12 x EUR 31.4556 = EUR 377.47 for a B2ls v2 in West Europe at the standard pay-as-you-go rate.",
+    "formula": "12 x EUR 31.9402 = EUR 383.28 for a B2ls v2 in West Europe at the standard pay-as-you-go rate.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/"
    },
    "promo_to_renewal_jump": {
@@ -9269,7 +9265,7 @@
   "method": {
    "cost_per_gb_ram": "eur_per_gb_ram_month = price_eur_ex_vat_per_month / ram_gb. Computed on the RENEWAL price where one exists, because the renewal is what the buyer lives with; the same figure on the current price is carried in normalised_on_current_price on every plan.",
    "cost_per_vcpu": "eur_per_vcpu_month = price_eur_ex_vat_per_month / vcpu. Same basis.",
-   "vat_axis": "Ex VAT. IONOS quotes inc-VAT at 19 percent and its net figures are gross / 1.19, computed here since IONOS's page stopped carrying its own net figures (EUR 3.36 / 5.88 / 14.29 now, EUR 10.08 / 18.49 / 49.58 at renewal, checked 2026-11-15). Vultr, Azure and WP Engine state no VAT treatment at all; their figures are used as displayed and flagged.",
+   "vat_axis": "Ex VAT. IONOS quotes inc-VAT at 19 percent and its net figures are gross / 1.19, computed here since IONOS's page stopped carrying its own net figures (EUR 10.08 / 18.49 / 34.45, checked 2026-12-13). Vultr, Azure and WP Engine state no VAT treatment at all; their figures are used as displayed and flagged.",
    "currency_axis": "EUR. USD converted once, at 0.927472, indicatively. CHF not converted at all.",
    "what_a_null_means": "A null in a normalised field always means the input spec is null or the price could not be placed on the EUR axis. It never means zero. Every such plan is listed in excluded_plans below with its reason.",
    "a_warning_about_vcpu": "The per-vCPU figures are published but are the weaker of the two metrics, because a vCPU is not a comparable unit across sellers. Google's own documentation records e2-small's 2 listed vCPUs as 0.5 guaranteed; Hetzner's CPX line is shared AMD and its CCX line is dedicated at roughly four times the price for the same count; Azure's B-series bank credits and throttle to a 20 or 30 percent baseline. Cost per GB of RAM has no equivalent ambiguity, which is why it leads the tables."
@@ -9293,11 +9289,11 @@
    },
    {
     "provider": "IONOS",
-    "cheapest_plan": "VPS XXL+ (Linux)",
-    "eur_per_gb_ram_month": 2.0658,
+    "cheapest_plan": "VPS XL+ (Linux)",
+    "eur_per_gb_ram_month": 2.1531,
     "formula": null,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.5954 per GB of RAM ex VAT; from month 4 it is EUR 2.0658. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 41 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "provider": "Scaleway",
@@ -9417,19 +9413,19 @@
     "caveat": "NOT ORDERABLE AT CAPTURE. The row carried the label 'not available' (CSS class product-highlight-label-NotAvailable) on 2026-08-18. The page explains the Cost-Optimized range runs on older hardware and that 'this resource-saving use means that the number of available servers is limited'. The price endpoint still returns active=true for all three EU datacentres. These two rows carry Hetzner's lowest cost per GB of RAM and a reader cannot necessarily buy either of them. The cheapest Hetzner row with no availability label at capture is CPX32 at EUR 4.4988 per GB of RAM, which is 4.0 times CX33."
    },
    {
-    "id": "ionos--vps-xxl+",
+    "id": "ionos--vps-xl+",
     "provider": "IONOS",
-    "plan": "VPS XXL+ (Linux)",
+    "plan": "VPS XL+ (Linux)",
     "segment": "vps_eu",
-    "value_eur": 2.0658,
+    "value_eur": 2.1531,
     "formula": null,
-    "basis_price_eur_month": 49.58,
-    "ram_gb": 24,
-    "vcpu": 12,
+    "basis_price_eur_month": 34.45,
+    "ram_gb": 16,
+    "vcpu": 8,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.5954 per GB of RAM ex VAT; from month 4 it is EUR 2.0658. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 41 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "ionos--vps-l+",
@@ -9443,8 +9439,8 @@
     "vcpu": 4,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.7350 per GB of RAM ex VAT; from month 4 it is EUR 2.3112. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 22 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "ionos--vps-m+",
@@ -9458,8 +9454,8 @@
     "vcpu": 2,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.8400 per GB of RAM ex VAT; from month 4 it is EUR 2.5200. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 12 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "scaleway--dev1-s",
@@ -9809,19 +9805,19 @@
     "caveat": "NO DISK AND NO IPv4 IN THE PRICE. Verbatim from the pricing page: 'List prices include egress and IPv6 addresses. Storage (local, block) and attached public IPv4 addresses are excluded.' A flexible public IPv4 is EUR 0.004 per hour, about EUR 2.92 per month at 730 hours. The monthly figure is the page's own 'Approx. per month' column, which equals hourly x 730."
    },
    {
-    "id": "ionos--vps-xxl+",
+    "id": "ionos--vps-xl+",
     "provider": "IONOS",
-    "plan": "VPS XXL+ (Linux)",
+    "plan": "VPS XL+ (Linux)",
     "segment": "vps_eu",
-    "value_eur": 4.1317,
+    "value_eur": 4.3063,
     "formula": null,
-    "basis_price_eur_month": 49.58,
-    "ram_gb": 24,
-    "vcpu": 12,
+    "basis_price_eur_month": 34.45,
+    "ram_gb": 16,
+    "vcpu": 8,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.5954 per GB of RAM ex VAT; from month 4 it is EUR 2.0658. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 41 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "ionos--vps-l+",
@@ -9835,8 +9831,8 @@
     "vcpu": 4,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.7350 per GB of RAM ex VAT; from month 4 it is EUR 2.3112. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 22 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "vultr--cloud-compute-regular-performance-1-vcpu---1-gb",
@@ -9880,8 +9876,8 @@
     "vcpu": 2,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.8400 per GB of RAM ex VAT; from month 4 it is EUR 2.5200. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 12 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "exoscale--standard-micro",
@@ -10171,19 +10167,19 @@
     "caveat": "NOT ORDERABLE AT CAPTURE. The row carried the label 'not available' (CSS class product-highlight-label-NotAvailable) on 2026-08-18. The page explains the Cost-Optimized range runs on older hardware and that 'this resource-saving use means that the number of available servers is limited'. The price endpoint still returns active=true for all three EU datacentres. These two rows carry Hetzner's lowest cost per GB of RAM and a reader cannot necessarily buy either of them. The cheapest Hetzner row with no availability label at capture is CPX32 at EUR 4.4988 per GB of RAM, which is 4.0 times CX33."
    },
    {
-    "id": "ionos--vps-xxl+",
+    "id": "ionos--vps-xl+",
     "provider": "IONOS",
-    "plan": "VPS XXL+ (Linux)",
+    "plan": "VPS XL+ (Linux)",
     "segment": "vps_eu",
-    "value_eur": 2.0658,
+    "value_eur": 2.1531,
     "formula": null,
-    "basis_price_eur_month": 49.58,
-    "ram_gb": 24,
-    "vcpu": 12,
+    "basis_price_eur_month": 34.45,
+    "ram_gb": 16,
+    "vcpu": 8,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.5954 per GB of RAM ex VAT; from month 4 it is EUR 2.0658. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 41 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "ionos--vps-l+",
@@ -10197,8 +10193,8 @@
     "vcpu": 4,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.7350 per GB of RAM ex VAT; from month 4 it is EUR 2.3112. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 22 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "ionos--vps-m+",
@@ -10212,8 +10208,8 @@
     "vcpu": 2,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.8400 per GB of RAM ex VAT; from month 4 it is EUR 2.5200. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 12 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "scaleway--dev1-s",
@@ -10460,9 +10456,9 @@
     "provider": "Microsoft Azure",
     "plan": "Azure Virtual Machines B2ls v2 (Standard_B2ls_v2), Linux, pay-as-you-go, West Europe",
     "segment": "hyperscaler",
-    "value_eur": 7.8639,
+    "value_eur": 7.9851,
     "formula": null,
-    "basis_price_eur_month": 31.4556,
+    "basis_price_eur_month": 31.9402,
     "ram_gb": 4,
     "vcpu": 2,
     "price_currency": "EUR",
@@ -10475,9 +10471,9 @@
     "provider": "Microsoft Azure",
     "plan": "Azure Virtual Machines B2ts v2 (Standard_B2ts_v2), Linux, pay-as-you-go, West Europe",
     "segment": "hyperscaler",
-    "value_eur": 7.8639,
+    "value_eur": 7.9851,
     "formula": null,
-    "basis_price_eur_month": 7.8639,
+    "basis_price_eur_month": 7.9851,
     "ram_gb": 1,
     "vcpu": 2,
     "price_currency": "EUR",
@@ -10627,9 +10623,9 @@
     "provider": "Microsoft Azure",
     "plan": "Azure Virtual Machines B2ts v2 (Standard_B2ts_v2), Linux, pay-as-you-go, West Europe",
     "segment": "hyperscaler",
-    "value_eur": 3.932,
+    "value_eur": 3.9926,
     "formula": null,
-    "basis_price_eur_month": 7.8639,
+    "basis_price_eur_month": 7.9851,
     "ram_gb": 1,
     "vcpu": 2,
     "price_currency": "EUR",
@@ -10638,19 +10634,19 @@
     "caveat": "COMPONENT PRICE. Compute and RAM only: no boot disk, no outbound transfer, no public IPv4, no load balancer, no backups, no support above the free tier."
    },
    {
-    "id": "ionos--vps-xxl+",
+    "id": "ionos--vps-xl+",
     "provider": "IONOS",
-    "plan": "VPS XXL+ (Linux)",
+    "plan": "VPS XL+ (Linux)",
     "segment": "vps_eu",
-    "value_eur": 4.1317,
+    "value_eur": 4.3063,
     "formula": null,
-    "basis_price_eur_month": 49.58,
-    "ram_gb": 24,
-    "vcpu": 12,
+    "basis_price_eur_month": 34.45,
+    "ram_gb": 16,
+    "vcpu": 8,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.5954 per GB of RAM ex VAT; from month 4 it is EUR 2.0658. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 41 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "ionos--vps-l+",
@@ -10664,8 +10660,8 @@
     "vcpu": 4,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.7350 per GB of RAM ex VAT; from month 4 it is EUR 2.3112. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 22 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "vultr--cloud-compute-regular-performance-1-vcpu---1-gb",
@@ -10709,8 +10705,8 @@
     "vcpu": 2,
     "price_currency": "EUR",
     "converted": false,
-    "commitment": "annual",
-    "caveat": "THE RANKED FIGURE IS THE RENEWAL, NOT THE HEADLINE. IONOS is the only seller here quoting inc-VAT and the only EU VPS seller with a genuine introductory rate. On the 3-month promotional rate this plan is EUR 0.8400 per GB of RAM ex VAT; from month 4 it is EUR 2.5200. On 2026-08-18 every card sat on a 12-month minimum contract term, billed monthly; the page checked on 2026-11-15 says only that offers 'teils abhaengig von Mindestvertragslaufzeiten' are, so the term is carried forward unconfirmed."
+    "commitment": "monthly",
+    "caveat": "Quoted inc VAT at 19 percent and ranked ex VAT. The card checked on 2026-12-13 reads 'Dauerhaft nur 12 EUR /Monat, monatlich kuendbar', so there is no introductory rate. A one-off setup fee of EUR 10.00 inc VAT is charged and is not in the monthly figure."
    },
    {
     "id": "exoscale--standard-micro",
@@ -10897,9 +10893,9 @@
     "provider": "Microsoft Azure",
     "plan": "Azure Virtual Machines B2ls v2 (Standard_B2ls_v2), Linux, pay-as-you-go, West Europe",
     "segment": "hyperscaler",
-    "value_eur": 15.7278,
+    "value_eur": 15.9701,
     "formula": null,
-    "basis_price_eur_month": 31.4556,
+    "basis_price_eur_month": 31.9402,
     "ram_gb": 4,
     "vcpu": 2,
     "price_currency": "EUR",
@@ -11370,28 +11366,6 @@
      "jump_formula": "Renewal 16.99 / promotional 3.99 = 4.26x per month; year two 47.88 / year one 47.88 = 1.00x."
     },
     {
-     "id": "ionos--vps-xxl+",
-     "provider": "IONOS",
-     "plan": "VPS XXL+ (Linux)",
-     "segment": "vps_eu",
-     "currency": "EUR",
-     "promotional_monthly": 17.0,
-     "renewal_monthly": 59.0,
-     "renewal_published": true,
-     "monthly_multiple": 3.47,
-     "cliff_at_month": 4,
-     "cliff_note": "The promotional rate runs 3 months ('fuer 3 Monate' on the card), so the renewal rate first appears on the month-4 invoice, inside a 12-month minimum contract term.",
-     "year_one": 582.0,
-     "year_one_ex_vat_eur": 489.09,
-     "year_one_is_amount_actually_charged": false,
-     "year_two": 708.0,
-     "year_two_ex_vat_eur": 594.96,
-     "year_two_over_year_one": 1.22,
-     "year_one_formula": "3 months at the promotional rate + 9 months at the renewal rate. Ex VAT: 3 x 14.29 + 9 x 49.58 = 489.09 EUR. Inc VAT at 19 percent: 3 x 17.00 + 9 x 59.00 = 582.00 EUR.",
-     "year_two_formula": "12 months at the renewal rate. Ex VAT: 12 x 49.58 = 594.96 EUR. Inc VAT: 12 x 59.00 = 708.00 EUR.",
-     "jump_formula": "Renewal 59.00 / promotional 17.00 = 3.47x per month. Year two 708.00 / year one 582.00 = 1.22x."
-    },
-    {
      "id": "hostinger--premium",
      "provider": "Hostinger",
      "plan": "Premium",
@@ -11412,50 +11386,6 @@
      "year_one_formula": "12 x EUR 2.99 = EUR 35.88, ex VAT. But the quoted rate requires a 48-MONTH prepayment: 48 months, paid upfront (143.52 EUR charged once).",
      "year_two_formula": "12 x EUR 2.99 = EUR 35.88, ex VAT. On the 48-month term the introductory rate runs for FOUR years, so year two is still at the intro rate and the cliff does not arrive until month 49. That is the opposite of the usual pattern and it is why the term matters more than the rate here.",
      "jump_formula": "Renewal 9.99 / promotional 2.99 = 3.34x per month; year two 35.88 / year one 35.88 = 1.00x."
-    },
-    {
-     "id": "ionos--vps-l+",
-     "provider": "IONOS",
-     "plan": "VPS L+ (Linux)",
-     "segment": "vps_eu",
-     "currency": "EUR",
-     "promotional_monthly": 7.0,
-     "renewal_monthly": 22.0,
-     "renewal_published": true,
-     "monthly_multiple": 3.14,
-     "cliff_at_month": 4,
-     "cliff_note": "The promotional rate runs 3 months ('fuer 3 Monate' on the card), so the renewal rate first appears on the month-4 invoice, inside a 12-month minimum contract term.",
-     "year_one": 219.0,
-     "year_one_ex_vat_eur": 184.05,
-     "year_one_is_amount_actually_charged": false,
-     "year_two": 264.0,
-     "year_two_ex_vat_eur": 221.88,
-     "year_two_over_year_one": 1.21,
-     "year_one_formula": "3 months at the promotional rate + 9 months at the renewal rate. Ex VAT: 3 x 5.88 + 9 x 18.49 = 184.05 EUR. Inc VAT at 19 percent: 3 x 7.00 + 9 x 22.00 = 219.00 EUR.",
-     "year_two_formula": "12 months at the renewal rate. Ex VAT: 12 x 18.49 = 221.88 EUR. Inc VAT: 12 x 22.00 = 264.00 EUR.",
-     "jump_formula": "Renewal 22.00 / promotional 7.00 = 3.14x per month. Year two 264.00 / year one 219.00 = 1.21x."
-    },
-    {
-     "id": "ionos--vps-m+",
-     "provider": "IONOS",
-     "plan": "VPS M+ (Linux)",
-     "segment": "vps_eu",
-     "currency": "EUR",
-     "promotional_monthly": 4.0,
-     "renewal_monthly": 12.0,
-     "renewal_published": true,
-     "monthly_multiple": 3.0,
-     "cliff_at_month": 4,
-     "cliff_note": "The promotional rate runs 3 months ('fuer 3 Monate' on the card), so the renewal rate first appears on the month-4 invoice, inside a 12-month minimum contract term.",
-     "year_one": 120.0,
-     "year_one_ex_vat_eur": 100.8,
-     "year_one_is_amount_actually_charged": false,
-     "year_two": 144.0,
-     "year_two_ex_vat_eur": 120.96,
-     "year_two_over_year_one": 1.2,
-     "year_one_formula": "3 months at the promotional rate + 9 months at the renewal rate. Ex VAT: 3 x 3.36 + 9 x 10.08 = 100.80 EUR. Inc VAT at 19 percent: 3 x 4.00 + 9 x 12.00 = 120.00 EUR.",
-     "year_two_formula": "12 months at the renewal rate. Ex VAT: 12 x 10.08 = 120.96 EUR. Inc VAT: 12 x 12.00 = 144.00 EUR.",
-     "jump_formula": "Renewal 12.00 / promotional 4.00 = 3.00x per month. Year two 144.00 / year one 120.00 = 1.20x."
     },
     {
      "id": "hostinger--cloud-startup",
@@ -11552,7 +11482,7 @@
      "segment": "hyperscaler",
      "currency": "USD",
      "promotional_monthly": 0,
-     "renewal_monthly": 0.0431,
+     "renewal_monthly": 0.0438,
      "renewal_published": true,
      "monthly_multiple": null,
      "cliff_at_month": null,
@@ -11560,11 +11490,11 @@
      "year_one": null,
      "year_one_ex_vat_eur": null,
      "year_one_is_amount_actually_charged": false,
-     "year_two": 377.47,
+     "year_two": 383.28,
      "year_two_ex_vat_eur": null,
      "year_two_over_year_one": null,
      "year_one_formula": "NOT COMPUTABLE. A USD 200 credit valid 30 days is drawn down at standard rates against EUR-quoted prices, so its duration depends on consumption and its value crosses a currency boundary. No fixed year-one figure exists.",
-     "year_two_formula": "12 x EUR 31.4556 = EUR 377.47 for a B2ls v2 in West Europe at the standard pay-as-you-go rate.",
+     "year_two_formula": "12 x EUR 31.9402 = EUR 383.28 for a B2ls v2 in West Europe at the standard pay-as-you-go rate.",
      "jump_formula": "The renewal price is the standard published rate, so there is no cliff. The promotional element sits entirely in new-customer credits."
     },
     {
@@ -11809,9 +11739,9 @@
     "url": "https://www.ionos.de/server/vps"
    },
    {
-    "id": "ionos--vps-xxl+",
+    "id": "ionos--vps-xl+",
     "provider": "IONOS",
-    "plan": "VPS XXL+ (Linux)",
+    "plan": "VPS XL+ (Linux)",
     "segment": "vps_eu",
     "added_cost": {
      "amount": 0.0,
@@ -11819,7 +11749,7 @@
     },
     "added_cost_eur": 0.0,
     "added_cost_eur_range": null,
-    "plan_plus_1tb_eur_month": 49.58,
+    "plan_plus_1tb_eur_month": 34.45,
     "egress_share_of_total_pct": 0.0,
     "egress_multiple_of_instance": null,
     "arithmetic": "The VPS card states 'Unbegrenzter Traffic' with an uplink of up to 1 Gbit/s and no volume figure, so 1,000 GB x EUR 0.00 = EUR 0.00.",
@@ -12125,9 +12055,9 @@
     },
     "added_cost_eur": 72.62,
     "added_cost_eur_range": null,
-    "plan_plus_1tb_eur_month": 104.08,
-    "egress_share_of_total_pct": 69.8,
-    "egress_multiple_of_instance": 2.31,
+    "plan_plus_1tb_eur_month": 104.56,
+    "egress_share_of_total_pct": 69.5,
+    "egress_multiple_of_instance": 2.27,
     "arithmetic": "The bandwidth page states 'Note: 1 TB = 1,000 GB', so no binary conversion. Free allowance 100 GB per account. Chargeable = 900 GB in the 'Next 10 TB/Month' band for a European source: 900 x USD 0.087 = USD 78.30.",
     "caveat": "Choosing 'Routing preference transit ISP network' instead of the Microsoft premium global network gives 900 x USD 0.080 = USD 72.00. Note the mismatch of units: the VM price is quoted in EUR and the egress rate in USD, so any combined figure crosses a currency boundary.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/"
@@ -12143,9 +12073,9 @@
     },
     "added_cost_eur": 72.62,
     "added_cost_eur_range": null,
-    "plan_plus_1tb_eur_month": 80.48,
-    "egress_share_of_total_pct": 90.2,
-    "egress_multiple_of_instance": 9.23,
+    "plan_plus_1tb_eur_month": 80.61,
+    "egress_share_of_total_pct": 90.1,
+    "egress_multiple_of_instance": 9.09,
     "arithmetic": "The bandwidth page states 'Note: 1 TB = 1,000 GB', so no binary conversion. Free allowance 100 GB per account. Chargeable = 900 GB in the 'Next 10 TB/Month' band for a European source: 900 x USD 0.087 = USD 78.30.",
     "caveat": "Choosing 'Routing preference transit ISP network' instead of the Microsoft premium global network gives 900 x USD 0.080 = USD 72.00. Note the mismatch of units: the VM price is quoted in EUR and the egress rate in USD, so any combined figure crosses a currency boundary.",
     "url": "https://azure.microsoft.com/en-us/pricing/details/bandwidth/"
@@ -12915,7 +12845,7 @@
      "eur_per_vcpu"
     ],
     "reasons": [
-     "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.4556 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
+     "CORRECTION 9. EXCLUDED FROM THE EUR RANKING. B2s and B2ls v2 both return USD 0.048 per hour in westeurope, yet this file carries two different EUR monthlies for that identical dollar price: EUR 31.974 here, from the Retail Prices API's 4-decimal EUR rounding, and EUR 31.9402 on B2ls v2, from the pricing page's own FX conversion. The two are not comparable and counting both would rank one dollar price twice."
     ],
     "null_specs": [
      "transfer_tb",
@@ -14821,7 +14751,7 @@
      "key": "renewal_eur_month",
      "label": "Year 2 / mo",
      "unit": "EUR ex VAT",
-     "note": "What you pay from month 13. For 24 of 28 rows this equals the headline. For the IONOS rows it does not."
+     "note": "What you pay from month 13."
     },
     {
      "key": "specs_short",
@@ -14928,7 +14858,7 @@
      "key": "when_it_bites",
      "label": "Cliff at month",
      "unit": "month number",
-     "note": "4 for IONOS, 13 for SiteGround, 49 for Hostinger's 48-month term, 2 for Kinsta's free month."
+     "note": "13 for SiteGround, 49 for Hostinger's 48-month term, 2 for Kinsta's free month."
     }
    ],
    "default_sort": {
@@ -15147,7 +15077,7 @@
   },
   {
    "claim": "A definitive Azure EUR price",
-   "why": "Microsoft prices Azure in USD and converts to EUR once a month at a London closing spot rate, and says so on the page and in its API documentation: 'Other non-USD prices returned by the API are for your reference to help you estimate budget expenses.' This dataset also carries two different EUR monthlies for the same USD 0.048 per hour, EUR 31.4556 from the page and EUR 31.463 from the API, which is why the B2s row is excluded from the ranking."
+   "why": "Microsoft prices Azure in USD and converts to EUR once a month at a London closing spot rate, and says so on the page and in its API documentation: 'Other non-USD prices returned by the API are for your reference to help you estimate budget expenses.' This dataset also carries two different EUR monthlies for the same USD 0.048 per hour, EUR 31.9402 from the page and EUR 31.974 from the API, which is why the B2s row is excluded from the ranking."
   },
   {
    "claim": "Included transfer for Hetzner read off a Hetzner plan page",
@@ -15548,6 +15478,76 @@
    "method": "Weekly review: pricing/check_drift.py for rows with an exact live match, the provider pages read by hand for the rest.",
    "verified": 58,
    "of": 73
+  },
+  {
+   "reviewed_on": "2026-12-13",
+   "method": "Follow-up to the weekly review: IONOS page and Azure rate read by hand.",
+   "changes": [
+    {
+     "id": "ionos--vps-m+",
+     "field": "price.amount",
+     "old": 4.0,
+     "new": 12.0,
+     "currency": "EUR",
+     "why": "The 3-month introductory rate ended; the card now says 'Dauerhaft nur'. The standing price is unchanged."
+    },
+    {
+     "id": "ionos--vps-m+",
+     "field": "year_one.setup_fee",
+     "old": 0.0,
+     "new": 10.0,
+     "currency": "EUR",
+     "why": "The setup fee is no longer struck through on the card."
+    },
+    {
+     "id": "ionos--vps-l+",
+     "field": "price.amount",
+     "old": 7.0,
+     "new": 22.0,
+     "currency": "EUR",
+     "why": "The 3-month introductory rate ended; the card now says 'Dauerhaft nur'. The standing price is unchanged."
+    },
+    {
+     "id": "ionos--vps-l+",
+     "field": "year_one.setup_fee",
+     "old": 0.0,
+     "new": 10.0,
+     "currency": "EUR",
+     "why": "The setup fee is no longer struck through on the card."
+    },
+    {
+     "id": "ionos--vps-xxl+",
+     "field": "row",
+     "old": "VPS XXL+ (Linux), EUR 59.00 standing",
+     "new": "removed",
+     "currency": "EUR",
+     "why": "The page no longer lists VPS XXL+."
+    },
+    {
+     "id": "ionos--vps-xl+",
+     "field": "row",
+     "old": null,
+     "new": 41.0,
+     "currency": "EUR",
+     "why": "VPS XL+ is the largest plan the page lists now; it takes the place of XXL+."
+    },
+    {
+     "id": "microsoft--azure-virtual-machines-b2ls-v2-standard_b2ls_v2",
+     "field": "price.amount",
+     "old": 31.4556,
+     "new": 31.9402,
+     "currency": "EUR",
+     "why": "Microsoft's monthly USD to EUR rate moved from 0.897706 to 0.911535. The USD price is unchanged."
+    },
+    {
+     "id": "microsoft--azure-virtual-machines-b2ts-v2-standard_b2ts_v2",
+     "field": "price.amount",
+     "old": 7.8639,
+     "new": 7.9851,
+     "currency": "EUR",
+     "why": "Microsoft's monthly USD to EUR rate moved from 0.897706 to 0.911535. The USD price is unchanged."
+    }
+   ]
   }
  ]
 }

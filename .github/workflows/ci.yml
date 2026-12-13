@@ -44,3 +44,5 @@ jobs:
       # The rule selection itself lives in pyproject.toml [tool.ruff.lint].
       - name: ruff
         run: uvx ruff@0.16.7 check .
+      - name: tests
+        run: uv run --frozen python -m unittest discover tests
